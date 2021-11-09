@@ -210,3 +210,6 @@ this.argument("참/거짓", BoolArgumentType.bool()).executes(context -> {
 ![image](https://user-images.githubusercontent.com/45729082/140921889-4733ea1e-1ca5-4381-afaf-c4e9deb73665.png)
 
 ![image](https://user-images.githubusercontent.com/45729082/140921969-70f0a308-2367-4ca8-9c6c-05d1bb7ddcde.png)
+
+
+여기까지 읽었는데도 이해가 안 될 거 다 알고 있습니다. 예제를 따라해본 후 추가 설명이 필요하다면 개인 강의 가능하니 연락 주시기 바랍니다.
