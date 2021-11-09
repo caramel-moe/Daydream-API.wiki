@@ -1,1 +1,3 @@
-Welcome to the Daydream-API wiki!
+Daydream-API 위키에 오신 것을 환영합니다!
+
+오른쪽 목차를 확인하여 문서로 이동하세요
