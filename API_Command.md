@@ -127,9 +127,9 @@ public void onLoad() { // onEnable에 등록해도 상관 없음
 
 CaramelCommand.java
 ```java
-public class HelloWorldCommand extends AbstractCommand {
+public class CaramelCommand extends AbstractCommand {
 
-    public HelloWorldCommand() {
+    public CaramelCommand() {
         this.setAliases("cherry", "melon"); // Aliases 설정
         this.setDescription("테스트 명령어"); // 설명 설정
         this.setPermission("caramel.command"); // 권한 설정
